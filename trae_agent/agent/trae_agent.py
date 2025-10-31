@@ -11,7 +11,7 @@ from typing import override
 
 from trae_agent.agent.agent_basics import AgentError, AgentExecution
 from trae_agent.agent.base_agent import BaseAgent
-from trae_agent.prompt.agent_prompt import TRAE_AGENT_SYSTEM_PROMPT
+from trae_agent.prompt.agent_prompt import TRAE_AGENT_SYSTEM_PROMPT, METRIC_AGENT_SYSTEM_PROMPT
 from trae_agent.tools import tools_registry
 from trae_agent.tools.base import Tool, ToolResult
 from trae_agent.utils.config import MCPServerConfig, TraeAgentConfig
@@ -170,8 +170,9 @@ class TraeAgent(BaseAgent):
         return execution
 
     def get_system_prompt(self) -> str:
-        """Get the system prompt for TraeAgent."""
-        return TRAE_AGENT_SYSTEM_PROMPT
+        """Get the system prompt."""
+        return METRIC_AGENT_SYSTEM_PROMPT
+        # return TRAE_AGENT_SYSTEM_PROMPT
 
     @override
     def reflect_on_result(self, tool_results: list[ToolResult]) -> str | None:

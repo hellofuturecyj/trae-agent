@@ -21,7 +21,7 @@ from trae_agent.utils.mcp_client import MCPClient
 TraeAgentToolNames = [
     "str_replace_based_edit_tool",
     "sequentialthinking",
-    "json_edit_tool",
+    "metric_graph",
     "task_done",
     "bash",
 ]

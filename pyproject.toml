@@ -23,7 +23,9 @@ dependencies = [
     "asyncclick>=8.0.0",
     "pyyaml>=6.0.2",
     "textual>=0.50.0",
-    "pyinstaller==6.15.0"
+    "pyinstaller==6.15.0",
+    "networkx>=2.8.0",
+    "lxml>=6.0.2"
 ]
 
 [project.optional-dependencies]
@@ -33,6 +35,8 @@ test = [
     "pytest-mock>=3.12.0",
     "pytest-cov>=4.0.0",
     "pre-commit>=4.2.0",
+    "flask>=2.3.0",
+    "flask-cors>=4.0.0"
 ]
 evaluation = [
     "datasets>=3.6.0",

@@ -8,6 +8,7 @@ from trae_agent.tools.bash_tool import BashTool
 from trae_agent.tools.ckg_tool import CKGTool
 from trae_agent.tools.edit_tool import TextEditorTool
 from trae_agent.tools.json_edit_tool import JSONEditTool
+from trae_agent.tools.metric_graph_tool import MetricGraphTool
 from trae_agent.tools.sequential_thinking_tool import SequentialThinkingTool
 from trae_agent.tools.task_done_tool import TaskDoneTool
 from trae_agent.tools.xml_edit_tool import XMLEditTool
@@ -24,6 +25,7 @@ __all__ = [
     "TaskDoneTool",
     "CKGTool",
     "XMLEditTool",
+    "MetricGraphTool"
 ]
 
 tools_registry: dict[str, type[Tool]] = {
@@ -34,4 +36,5 @@ tools_registry: dict[str, type[Tool]] = {
     "task_done": TaskDoneTool,
     "xml_edit_tool": XMLEditTool,
     "ckg": CKGTool,
+    "metric_graph": MetricGraphTool
 }
